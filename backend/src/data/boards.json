@@ -1,0 +1,207 @@
+{
+  "boards": [
+    {
+      "id": "board-1",
+      "title": "Projeto TechFlow",
+      "background": "bg-gradient-to-br from-blue-600 to-blue-800",
+      "starred": true,
+      "lists": [
+        {
+          "id": "list-1",
+          "title": "Backlog",
+          "position": 0,
+          "cards": [
+            {
+              "id": "card-1",
+              "title": "Definir arquitetura do sistema",
+              "description": "Documentar microsserviços, banco de dados e fluxo de autenticação.",
+              "position": 0,
+              "labels": [
+                { "id": "lbl-1", "name": "Arquitetura", "color": "purple" }
+              ],
+              "dueDate": "2026-05-25",
+              "members": ["user-1", "user-2"],
+              "checklist": { "done": 2, "total": 5 }
+            },
+            {
+              "id": "card-2",
+              "title": "Pesquisa de concorrentes",
+              "description": "Analisar Trello, Asana e Monday.com.",
+              "position": 1,
+              "labels": [
+                { "id": "lbl-2", "name": "Pesquisa", "color": "sky" }
+              ],
+              "dueDate": null,
+              "members": ["user-3"],
+              "checklist": { "done": 0, "total": 3 }
+            }
+          ]
+        },
+        {
+          "id": "list-2",
+          "title": "Em andamento",
+          "position": 1,
+          "cards": [
+            {
+              "id": "card-3",
+              "title": "Implementar API REST",
+              "description": "Endpoints para boards, listas e cards com NestJS.",
+              "position": 0,
+              "labels": [
+                { "id": "lbl-3", "name": "Backend", "color": "green" }
+              ],
+              "dueDate": "2026-05-22",
+              "members": ["user-1"],
+              "checklist": { "done": 4, "total": 6 }
+            },
+            {
+              "id": "card-4",
+              "title": "UI do quadro Kanban",
+              "description": "Colunas arrastáveis, cards e modal de detalhes.",
+              "position": 1,
+              "labels": [
+                { "id": "lbl-4", "name": "Frontend", "color": "blue" }
+              ],
+              "dueDate": "2026-05-28",
+              "members": ["user-2", "user-4"],
+              "checklist": { "done": 1, "total": 4 }
+            }
+          ]
+        },
+        {
+          "id": "list-3",
+          "title": "Revisão",
+          "position": 2,
+          "cards": [
+            {
+              "id": "card-5",
+              "title": "Code review — autenticação",
+              "description": "Revisar PR #42 do módulo de login.",
+              "position": 0,
+              "labels": [
+                { "id": "lbl-5", "name": "Review", "color": "yellow" }
+              ],
+              "dueDate": "2026-05-20",
+              "members": ["user-1", "user-3"],
+              "checklist": { "done": 3, "total": 3 }
+            }
+          ]
+        },
+        {
+          "id": "list-4",
+          "title": "Concluído",
+          "position": 3,
+          "cards": [
+            {
+              "id": "card-6",
+              "title": "Setup do repositório",
+              "description": "Monorepo com frontend e backend configurados.",
+              "position": 0,
+              "labels": [
+                { "id": "lbl-6", "name": "DevOps", "color": "orange" }
+              ],
+              "dueDate": null,
+              "members": ["user-1"],
+              "checklist": { "done": 5, "total": 5 }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "board-2",
+      "title": "Marketing Q2",
+      "background": "bg-gradient-to-br from-violet-600 to-purple-800",
+      "starred": false,
+      "lists": [
+        {
+          "id": "list-5",
+          "title": "Ideias",
+          "position": 0,
+          "cards": [
+            {
+              "id": "card-7",
+              "title": "Campanha no Instagram",
+              "description": "Carrossel com cases de clientes.",
+              "position": 0,
+              "labels": [
+                { "id": "lbl-7", "name": "Social", "color": "pink" }
+              ],
+              "dueDate": "2026-06-01",
+              "members": ["user-2"],
+              "checklist": { "done": 0, "total": 4 }
+            }
+          ]
+        },
+        {
+          "id": "list-6",
+          "title": "Agendado",
+          "position": 1,
+          "cards": [
+            {
+              "id": "card-8",
+              "title": "Newsletter — Maio",
+              "description": "Template e copy para base de 12k contatos.",
+              "position": 0,
+              "labels": [
+                { "id": "lbl-8", "name": "Email", "color": "blue" }
+              ],
+              "dueDate": "2026-05-30",
+              "members": ["user-3", "user-4"],
+              "checklist": { "done": 2, "total": 5 }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "board-3",
+      "title": "Pessoal",
+      "background": "bg-gradient-to-br from-emerald-600 to-teal-800",
+      "starred": true,
+      "lists": [
+        {
+          "id": "list-7",
+          "title": "A fazer",
+          "position": 0,
+          "cards": [
+            {
+              "id": "card-9",
+              "title": "Estudar TypeScript avançado",
+              "description": "Generics, utility types e type guards.",
+              "position": 0,
+              "labels": [
+                { "id": "lbl-9", "name": "Estudo", "color": "green" }
+              ],
+              "dueDate": null,
+              "members": ["user-1"],
+              "checklist": { "done": 1, "total": 8 }
+            },
+            {
+              "id": "card-10",
+              "title": "Organizar home office",
+              "description": "",
+              "position": 1,
+              "labels": [],
+              "dueDate": "2026-05-24",
+              "members": ["user-1"],
+              "checklist": { "done": 0, "total": 2 }
+            }
+          ]
+        },
+        {
+          "id": "list-8",
+          "title": "Feito",
+          "position": 1,
+          "cards": []
+        }
+      ]
+    }
+  ],
+  "users": [
+    { "id": "user-1", "name": "Ana Silva", "initials": "AS", "color": "bg-rose-500" },
+    { "id": "user-2", "name": "Bruno Costa", "initials": "BC", "color": "bg-blue-500" },
+    { "id": "user-3", "name": "Carla Mendes", "initials": "CM", "color": "bg-amber-500" },
+    { "id": "user-4", "name": "Diego Lima", "initials": "DL", "color": "bg-emerald-500" }
+  ]
+}
